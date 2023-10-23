@@ -11,7 +11,7 @@
 ### 기술 로그
 
 - [기술 스택](https://github.com/Team-PalPalHae-Dealight/Team-PalPalHae-Dealight-FE/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-- [트러블 슈팅]()
+- [트러블 슈팅](https://github.com/Team-PalPalHae-Dealight/Team-PalPalHae-Dealight-FE/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 
 ### 회의
 
